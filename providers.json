@@ -1,0 +1,8 @@
+{
+  "nvidia": {"url": "https://integrate.api.nvidia.com/v1", "key": "NVIDIA_KEY"},
+  "cohere": {"url": "https://api.cohere.com/compatibility/v1", "key": "COHERE_KEY"},
+  "cloudflare": {"url": "https://api.cloudflare.com/client/v4/accounts/{CF_ACCOUNT}/ai/v1", "key": "CF_KEY"},
+  "groq": {"url": "https://api.groq.com/openai/v1", "key": "GROQ_KEY"},
+  "openrouter": {"url": "https://openrouter.ai/api/v1", "key": "OPENROUTER_KEY"},
+  "gemini": {"url": "https://generativelanguage.googleapis.com/v1beta/openai", "key": "GEMINI_KEY"}
+}

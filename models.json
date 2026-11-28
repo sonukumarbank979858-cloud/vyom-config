@@ -1,6 +1,13 @@
 {
   "version": 1,
-  "updated": "2026-11-27",
-  "add": [],
+  "updated": "2026-11-28",
+  "add": [
+    {
+      "n": "Llama 3.2 3B (CF)",
+      "p": "cloudflare",
+      "id": "@cf/meta/llama-3.2-3b-instruct",
+      "v": false
+    }
+  ],
   "hide": []
 }
